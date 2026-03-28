@@ -1,0 +1,36 @@
+.imgself{
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 150px;
+    height: 150px;
+
+}
+.body{
+    display: grid;
+    justify-content: center;
+}
+.TheCard{
+    font-family: sans-serif ;
+    margin-top: 100px ;
+    margin-right: auto;
+    margin-left: auto;
+    color: #2b2839;
+    background-color: #ddebf8;
+    width: 400px;
+    height: 5%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.txtinfo{
+    text-align: center;
+    width: 175px;
+    padding: 5px;
+    font-weight: bolder;
+    font-size: larger;
+}
+.border{
+    border-radius: 10px ;
+    border: 4px solid #d8cefe;
+}/*flex box creates colums of all the elements within the div 
+    only applies to parent elements not the child elements within the parent*/
